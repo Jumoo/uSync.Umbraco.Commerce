@@ -7,13 +7,14 @@ file covers the 19.x line, with 18.x history carried forward from `v18/main`; th
 
 ## 19.0.0-rc1 - 2026-11-12
 
-Release candidate for Umbraco 19. Includes everything in 18.0.1, and the fixes below that are
-still unreleased on the 18.x line.
+Release candidate for Umbraco 19. Includes everything in 18.0.2.
 
 ### Changed
 
 - Targets Umbraco 19 and .NET 11. Built against Umbraco 19.0.0-rc1, Umbraco Commerce 19.0.0-rc.1
   and uSync 19.0.0-rc1. No code changes were needed.
+
+## 18.1.0 - 2026-12-01
 
 ### Added
 
