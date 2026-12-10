@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceRegionHandler",
         "Regions",
-        "Commerce\\Region",
+        "Commerce/Region",
         CommerceConstants.Priorites.Region,
         Icon = "icon-flag-alt",
         IsTwoPass = true,

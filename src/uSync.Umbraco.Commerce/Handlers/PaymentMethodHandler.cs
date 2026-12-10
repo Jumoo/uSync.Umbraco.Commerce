@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommercePaymentMethodHandler",
         "Payment",
-        "Commerce\\PaymentMethod",
+        "Commerce/PaymentMethod",
         CommerceConstants.Priorites.PaymentMethod,
         Icon = "icon-multiple-credit-cards",
         EntityType = CommerceConstants.UdiEntityType.PaymentMethod

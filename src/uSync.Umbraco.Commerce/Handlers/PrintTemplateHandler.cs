@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommercePrintTemplateHandler",
         "Print",
-        "Commerce\\PrintTemplate",
+        "Commerce/PrintTemplate",
         CommerceConstants.Priorites.PrintTemplate,
         Icon = "icon-print",
         EntityType = CommerceConstants.UdiEntityType.PrintTemplate

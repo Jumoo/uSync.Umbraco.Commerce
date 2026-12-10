@@ -21,7 +21,7 @@ using uSync.Core;
 
 namespace uSync.Umbraco.Commerce.Handlers;
 
-[SyncHandler("CommerceGiftCardHandler", "Gift Cards", "Commerce\\GiftCard", CommerceConstants.Priorites.GiftCard,
+[SyncHandler("CommerceGiftCardHandler", "Gift Cards", "Commerce/GiftCard", CommerceConstants.Priorites.GiftCard,
     Icon = "icon-gift", EntityType = CommerceConstants.UdiEntityType.GiftCard)]
 public class GiftCardHandler : CommerceSyncHandlerBase<GiftCardReadOnly>, ISyncHandler,
     ISyncCommerceEventHandler<GiftCardSavedNotification>,

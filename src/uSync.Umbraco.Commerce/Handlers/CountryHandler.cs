@@ -30,7 +30,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceCountryHandler",
         "Countries",
-        "Commerce\\Country",
+        "Commerce/Country",
         CommerceConstants.Priorites.Country,
         Icon = "icon-globe",
         IsTwoPass = true,
