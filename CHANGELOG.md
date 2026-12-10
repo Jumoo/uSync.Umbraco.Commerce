@@ -5,6 +5,19 @@ commit history. Like uSync itself, this package ships one release line per Umbra
 file covers the 17.x line; the 18.x line lives on
 [`v18/main`](https://github.com/Jumoo/uSync.Umbraco.Commerce/blob/v18/main/CHANGELOG.md).
 
+## 17.2.1 - 2026-12-10
+
+### Fixed
+
+- Commerce handler folders use forward slashes (`Commerce/Stores` and so on), so exports, saves
+  and uSync Publisher pushes work on Linux hosts. They failed with "Invalid argument" on Azure App
+  Service (Linux) ([#49](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/49)).
+
+### Changed
+
+- Updated `dompurify` and `monaco-editor` in the `uSync.Umbraco.Commerce.Complete` client's
+  build dependencies.
+
 ## 17.2.0 - 2026-12-01
 
 ### Added
