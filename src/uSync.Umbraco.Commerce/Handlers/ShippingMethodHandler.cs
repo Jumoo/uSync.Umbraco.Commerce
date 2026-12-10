@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceShippingMethodHandler",
         "Shipping",
-        "Commerce\\ShippingMethod",
+        "Commerce/ShippingMethod",
         CommerceConstants.Priorites.ShippingMethod,
         Icon = "icon-truck",
         EntityType = CommerceConstants.UdiEntityType.ShippingMethod

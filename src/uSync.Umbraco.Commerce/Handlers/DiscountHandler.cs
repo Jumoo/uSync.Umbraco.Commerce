@@ -18,7 +18,7 @@ using uSync.Core;
 
 namespace uSync.Umbraco.Commerce.Handlers
 {
-    [SyncHandler("CommerceDiscountHandler", "Discounts", "Commerce\\Discount", CommerceConstants.Priorites.Discount,
+    [SyncHandler("CommerceDiscountHandler", "Discounts", "Commerce/Discount", CommerceConstants.Priorites.Discount,
         Icon = "icon-tag", EntityType = CommerceConstants.UdiEntityType.Discount)]
     public class DiscountHandler : CommerceSyncHandlerBase<DiscountReadOnly>, ISyncHandler,
         ISyncCommerceEventHandler<DiscountSavedNotification>,
