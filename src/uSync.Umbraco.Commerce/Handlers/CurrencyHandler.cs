@@ -19,7 +19,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceCurrencyHandler",
         "Currencies",
-        "Commerce\\Currency",
+        "Commerce/Currency",
         CommerceConstants.Priorites.Currency,
         Icon = "icon-coins-dollar-alt",
         EntityType = CommerceConstants.UdiEntityType.Currency
