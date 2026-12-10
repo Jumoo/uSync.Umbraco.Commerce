@@ -19,7 +19,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceOrderStatusHandler",
         "Order Statuses",
-        "Commerce\\OrderStatus",
+        "Commerce/OrderStatus",
         CommerceConstants.Priorites.OrderStatus,
         Icon = "icon-file-cabinet",
         EntityType = CommerceConstants.UdiEntityType.OrderStatus

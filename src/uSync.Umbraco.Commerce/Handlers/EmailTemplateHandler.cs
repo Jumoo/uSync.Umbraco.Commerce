@@ -19,7 +19,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceEmailTemplateHandler",
         "Email",
-        "Commerce\\EmailTemplate",
+        "Commerce/EmailTemplate",
         CommerceConstants.Priorites.EmailTemplate,
         Icon = "icon-mailbox",
         EntityType = CommerceConstants.UdiEntityType.EmailTemplate
