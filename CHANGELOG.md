@@ -5,6 +5,22 @@ commit history. Like uSync itself, this package ships one release line per Umbra
 file covers the 19.x line, with 18.x history carried forward from `v18/main`; the 18.x line lives on
 [`v18/main`](https://github.com/Jumoo/uSync.Umbraco.Commerce/blob/v18/main/CHANGELOG.md).
 
+## 19.0.0 - 2026-12-10
+
+First stable release for Umbraco 19. Includes everything in 18.1.0, including the new
+`uSync.Umbraco.Commerce.Complete` package.
+
+### Changed
+
+- Targets Umbraco 19 and .NET 11. Built against Umbraco Commerce 19.0.0 and uSync 19.0.0.
+- The `uSync.Umbraco.Commerce.Complete` client builds against `@umbraco-cms/backoffice` 19.0.0.
+
+### Fixed
+
+- Commerce handler folders use forward slashes (`Commerce/Stores` and so on), so exports, saves
+  and uSync Publisher pushes work on Linux hosts. They failed with "Invalid argument" on Azure App
+  Service (Linux) ([#49](https://github.com/Jumoo/uSync.Umbraco.Commerce/issues/49)).
+
 ## 19.0.0-rc1 - 2026-11-12
 
 Release candidate for Umbraco 19. Includes everything in 18.0.2.

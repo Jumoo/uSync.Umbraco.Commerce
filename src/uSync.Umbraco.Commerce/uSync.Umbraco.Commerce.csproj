@@ -8,8 +8,8 @@
     <PackageId>uSync.Umbraco.Commerce</PackageId>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Umbraco.Commerce" Version="19.0.0-rc.1" />
-    <PackageReference Include="uSync.Core" Version="19.0.0-rc1" />
-    <PackageReference Include="uSync.BackOffice" Version="19.0.0-rc1" />
+    <PackageReference Include="Umbraco.Commerce" Version="19.0.0" />
+    <PackageReference Include="uSync.Core" Version="19.0.0" />
+    <PackageReference Include="uSync.BackOffice" Version="19.0.0" />
   </ItemGroup>
 </Project>
