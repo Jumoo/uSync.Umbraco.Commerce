@@ -1,5 +1,8 @@
 # uSync.Umbraco.Commerce
 
+[![uSync.Umbraco.Commerce versions](https://releases.jumoo.co.uk/badges/versions/uSync.Umbraco.Commerce.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Umbraco.Commerce)
+[![uSync.Umbraco.Commerce downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Umbraco.Commerce.svg)](https://www.nuget.org/packages/uSync.Umbraco.Commerce)
+
 uSync serializers and handlers for [Umbraco Commerce](https://umbraco.com/products/add-ons/commerce/),
 the eCommerce solution for Umbraco.
 

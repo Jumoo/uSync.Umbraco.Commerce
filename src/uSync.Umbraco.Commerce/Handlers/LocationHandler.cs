@@ -25,7 +25,7 @@ namespace uSync.Umbraco.Commerce.Handlers;
 [SyncHandler(
     "CommerceLocationHandler",
     "Locations",
-    "Commerce\\Location",
+    "Commerce/Location",
     CommerceConstants.Priorites.Location,
     Icon = "icon-map-location",
     EntityType = CommerceConstants.UdiEntityType.Location

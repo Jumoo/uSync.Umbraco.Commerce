@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceExportTemplateHandler",
         "Export",
-        "Commerce\\ExportTemplate",
+        "Commerce/ExportTemplate",
         CommerceConstants.Priorites.ExportTemplate,
         Icon = "icon-sharing-iphone",
         EntityType = CommerceConstants.UdiEntityType.ExportTemplate
