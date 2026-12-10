@@ -25,7 +25,7 @@ namespace uSync.Umbraco.Commerce.Handlers;
 [SyncHandler(
     "CommerceStoreHandler",
     "Stores",
-    "Commerce\\Stores",
+    "Commerce/Stores",
     CommerceConstants.Priorites.Stores,
     Icon = "icon-store",
     IsTwoPass = true,

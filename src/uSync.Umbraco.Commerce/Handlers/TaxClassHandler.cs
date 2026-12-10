@@ -20,7 +20,7 @@ namespace uSync.Umbraco.Commerce.Handlers
     [SyncHandler(
         "CommerceTaxClassHandler",
         "Taxes",
-        "Commerce\\TaxClass",
+        "Commerce/TaxClass",
         CommerceConstants.Priorites.TaxClass,
         Icon = "icon-library",
         EntityType = CommerceConstants.UdiEntityType.TaxClass
